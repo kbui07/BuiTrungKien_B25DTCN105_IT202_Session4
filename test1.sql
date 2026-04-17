@@ -44,3 +44,7 @@ select * from products
 where stock > 15;
 select * from products
 where 1000000 < price < 25000000;
+select * from products 
+where stock > 0 and product_name != 'iPhone 15';
+select * from products 
+where price > 500000 and category_id != 1;
